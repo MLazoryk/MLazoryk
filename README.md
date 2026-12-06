@@ -6,7 +6,7 @@
 
 ## Technical Stack
 
-#### *Languages:*  Python, JavaScript  
+#### *Languages:* Java, Python, JavaScript, TypeScript, SQL
 #### *Frameworks & Libraries:*  Django, React, Node.js  
 #### *AI/ML:*  TensorFlow, scikit-learn, practical AI integration  
 #### *Cloud & DevOps:*  AWS, Docker, CI/CD  
@@ -22,9 +22,9 @@
 
 ####  - Junior Full Stack Engineer 
 ####  - AI/Software Developer 
-####  - Backend Developer (Python/Django)
+####  - Backend Developer 
 
-#### Open to **remote opportunities** and **innovative technical projects**.
+#### Looking for Internships, Graduate, and Junior Full-Stack roles worldwide (Remote, Hybrid, or On-site). Send me a message to connect!**.
 
 </td>
 </tr>
