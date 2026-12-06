@@ -24,7 +24,7 @@
 ####  - AI/Software Developer 
 ####  - Backend Developer 
 
-#### Looking for Internships, Graduate, and Junior Full-Stack roles worldwide (Remote, Hybrid, or On-site). Send me a message to connect!.
+#### Looking for Internships, Graduate, and Junior Full-Stack roles worldwide (Remote, Hybrid, or On-site).
 
 </td>
 </tr>
